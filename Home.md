@@ -1,2 +1,2 @@
 * The Wagerr Electron App can easily run alongside your existing or new Wagerr Core QT installation. However, they can not be ran at the same time. 
-* The Wagerr App currently only supports the default data directory
+* The Wagerr Electron App currently only supports the default data directory
