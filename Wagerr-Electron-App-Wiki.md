@@ -1,1 +1,1 @@
-Welcome to the wagerr-electron-app wiki!
+* [Backing up your Wallet](https://github.com/wagerr/wagerr-electron-app/wiki/Backing-up-your-Wallet)
