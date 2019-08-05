@@ -1,4 +1,7 @@
 Similar to the QT wallet, the electron wallet can safely backup your wallet.dat to a directory of your choosing. 
 
 To backup your wallet.dat
-
+* In the top navigation bar select Settings - Prefrences.
+* ![Settings](https://prnt.sc/oomv6j)
+* Select export under backup wallet, and save in a safe and secure place.
+* ![Backup](https://prnt.sc/oomvva)
