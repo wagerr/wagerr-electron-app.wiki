@@ -4,4 +4,4 @@ To backup your wallet.dat
 * In the top navigation bar select Settings - Prefrences.
 ![Settings](https://i.imgur.com/rbaRq2p.png)
 * Select export under backup wallet, and save in a safe and secure place.
-* ![Backup](https://prnt.sc/oomvva)
+![Export](https://i.imgur.com/o7HOAAY.png)
